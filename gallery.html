@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAHA Michigan - Gallery</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@400;700&family=Tajawal:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo-text">
+                <a href="index.html" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <img src="img/jaha.png" alt="JAHA Logo" style="width: 50px; height: 50px; object-fit: contain;">
+                    <div>
+                        <h1>JAHA</h1>
+                        <p>Jordanian American Heritage Association</p>
+                    </div>
+                </a>
+            </div>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a>
+                    </li>
+                    <li><a href="about.html"><span class="lang-ar">من نحن</span><span class="lang-en">About
+                                Us</span></a></li>
+                    <li><a href="events.html"><span class="lang-ar">الفعاليات</span><span
+                                class="lang-en">Events</span></a></li>
+                    <li><a href="gallery.html" class="active"><span class="lang-ar">المعرض</span><span
+                                class="lang-en">Gallery</span></a></li>
+                    <li><a href="donate.html"><span class="lang-ar">تبرع</span><span class="lang-en">Donate</span></a>
+                    </li>
+                    <li><button id="lang-toggle">English</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2 class="section-title">
+            <span class="lang-ar">معرض الصور</span>
+            <span class="lang-en">Photo Gallery</span>
+        </h2>
+
+        <p style="text-align: center; margin-bottom: 2rem; color: #888;">
+            <span class="lang-ar">لمحات من فعالياتنا ونشاطاتنا المجتمعية</span>
+            <span class="lang-en">Glimpses of our events and community activities</span>
+        </p>
+
+        <div class="masonry-grid">
+            <!-- Item 1 -->
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x400/111/C5A065?text=Annual+Gala" alt="Annual Gala">
+                <div class="gallery-caption">
+                    <span class="lang-ar">الاحتفال السنوي 2025</span>
+                    <span class="lang-en">Annual Gala 2025</span>
+                </div>
+            </div>
+            <!-- Item 2 -->
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x800/111/C5A065?text=Picnic" alt="Picnic">
+                <div class="gallery-caption">
+                    <span class="lang-ar">نزهة العائلة</span>
+                    <span class="lang-en">Family Picnic</span>
+                </div>
+            </div>
+            <!-- Item 3 -->
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x500/111/C5A065?text=Heritage" alt="Heritage">
+                <div class="gallery-caption">
+                    <span class="lang-ar">يوم التراث</span>
+                    <span class="lang-en">Heritage Day</span>
+                </div>
+            </div>
+            <!-- Item 4 -->
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x600/111/C5A065?text=Workshop" alt="Workshop">
+                <div class="gallery-caption">
+                    <span class="lang-ar">ورشة عمل الشباب</span>
+                    <span class="lang-en">Youth Workshop</span>
+                </div>
+            </div>
+            <!-- Item 5 -->
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x450/111/C5A065?text=Community" alt="Community">
+                <div class="gallery-caption">
+                    <span class="lang-ar">لقاء مجتمعي</span>
+                    <span class="lang-en">Community Meeting</span>
+                </div>
+            </div>
+            <!-- Item 6 -->
+            <div class="gallery-item">
+                <img src="https://placehold.co/600x700/111/C5A065?text=Art" alt="Art">
+                <div class="gallery-caption">
+                    <span class="lang-ar">معرض فني</span>
+                    <span class="lang-en">Art Exhibition</span>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 JAHA Michigan. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAHA Michigan - Donate</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@400;700&family=Tajawal:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo-text">
+                <a href="index.html" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <img src="img/jaha.png" alt="JAHA Logo" style="width: 50px; height: 50px; object-fit: contain;">
+                    <div>
+                        <h1>JAHA</h1>
+                        <p>Jordanian American Heritage Association</p>
+                    </div>
+                </a>
+            </div>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a>
+                    </li>
+                    <li><a href="about.html"><span class="lang-ar">من نحن</span><span class="lang-en">About
+                                Us</span></a></li>
+                    <li><a href="events.html"><span class="lang-ar">الفعاليات</span><span
+                                class="lang-en">Events</span></a></li>
+                    <li><a href="gallery.html"><span class="lang-ar">المعرض</span><span
+                                class="lang-en">Gallery</span></a></li>
+                    <li><a href="donate.html" class="active"><span class="lang-ar">تبرع</span><span
+                                class="lang-en">Donate</span></a></li>
+                    <li><button id="lang-toggle">English</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2 class="section-title">
+            <span class="lang-ar">دعمكم يصنع الفرق</span>
+            <span class="lang-en">Your Support Makes a Difference</span>
+        </h2>
+
+        <div class="grid-3" style="max-width: 900px; margin: 0 auto 4rem;">
+            <div class="card">
+                <div class="card-icon">💝</div>
+                <h3><span class="lang-ar">اشترك كعضو</span><span class="lang-en">Become a Member</span></h3>
+                <p>
+                    <span class="lang-ar">انضم لعضوية الجمعية وساهم في صنع القرار.</span>
+                    <span class="lang-en">Join the membership and participate in decision making.</span>
+                </p>
+                <a href="#" class="btn btn-secondary" style="margin-top: 1rem;">
+                    <span class="lang-ar">اشترك الآن</span>
+                    <span class="lang-en">Join Now</span>
+                </a>
+            </div>
+            <div class="card">
+                <div class="card-icon">💸</div>
+                <h3><span class="lang-ar">تبرع مالي</span><span class="lang-en">Donate Money</span></h3>
+                <p>
+                    <span class="lang-ar">دعم برامجنا التعليمية والخيرية.</span>
+                    <span class="lang-en">Support our educational and charity programs.</span>
+                </p>
+                <a href="#" class="btn btn-primary" style="margin-top: 1rem;">
+                    <span class="lang-ar">تبرع الآن</span>
+                    <span class="lang-en">Donate Now</span>
+                </a>
+            </div>
+            <div class="card">
+                <div class="card-icon">🤝</div>
+                <h3><span class="lang-ar">تطوع معنا</span><span class="lang-en">Volunteer</span></h3>
+                <p>
+                    <span class="lang-ar">شارك وقتك وخبراتك لخدمة المجتمع.</span>
+                    <span class="lang-en">Share your time and expertise to serve the community.</span>
+                </p>
+                <a href="#volunteer-form" class="btn btn-secondary" style="margin-top: 1rem;">
+                    <span class="lang-ar">سجل كمتطوع</span>
+                    <span class="lang-en">Register</span>
+                </a>
+            </div>
+        </div>
+
+        <div id="volunteer-form"
+            style="max-width: 600px; margin: 0 auto; background: #111; padding: 2rem; border-radius: 10px; border: 1px solid #333;">
+            <h3 style="text-align: center; margin-bottom: 2rem;">
+                <span class="lang-ar">نموذج التطوع</span>
+                <span class="lang-en">Volunteer Registration</span>
+            </h3>
+
+            <form>
+                <div class="form-group">
+                    <label>
+                        <span class="lang-ar">الاسم الكامل</span>
+                        <span class="lang-en">Full Name</span>
+                    </label>
+                    <input type="text" class="form-control" placeholder="...">
+                </div>
+                <div class="form-group">
+                    <label>
+                        <span class="lang-ar">البريد الإلكتروني</span>
+                        <span class="lang-en">Email Address</span>
+                    </label>
+                    <input type="email" class="form-control" placeholder="email@example.com">
+                </div>
+                <div class="form-group">
+                    <label>
+                        <span class="lang-ar">مجال الاهتمام</span>
+                        <span class="lang-en">Area of Interest</span>
+                    </label>
+                    <select class="form-control" style="font-family: inherit;">
+                        <option value="events">
+                            <span class="lang-ar">تنظيم الفعاليات</span>
+                            <!-- English text handled inside option differently in real app or use separate options, keeping simple here -->
+                            (Events Organization)
+                        </option>
+                        <option value="education">
+                            <span class="lang-ar">التعليم والتدريب</span>
+                            (Education & Training)
+                        </option>
+                        <option value="media">
+                            <span class="lang-ar">الإعلام والتصوير</span>
+                            (Media & Photography)
+                        </option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <span class="lang-ar">رسالة (اختياري)</span>
+                        <span class="lang-en">Message (Optional)</span>
+                    </label>
+                    <textarea class="form-control" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    <span class="lang-ar">إرسال</span>
+                    <span class="lang-en">Submit</span>
+                </button>
+            </form>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 JAHA Michigan. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

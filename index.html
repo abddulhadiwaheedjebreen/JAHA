@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAHA Michigan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@400;700&family=Tajawal:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo-text">
+                <a href="index.html" style="display: flex; align-items: center; gap: 0.5rem;">
+                    <img src="img/jaha.png" alt="JAHA Logo" style="width: 50px; height: 50px; object-fit: contain;">
+                    <div>
+                        <h1>JAHA</h1>
+                        <p>Jordanian American Heritage Association</p>
+                    </div>
+                </a>
+            </div>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="index.html" class="active">
+                            <span class="lang-ar">الرئيسية</span>
+                            <span class="lang-en">Home</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="about.html">
+                            <span class="lang-ar">من نحن</span>
+                            <span class="lang-en">About Us</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="events.html">
+                            <span class="lang-ar">الفعاليات</span>
+                            <span class="lang-en">Events</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="gallery.html">
+                            <span class="lang-ar">المعرض</span>
+                            <span class="lang-en">Gallery</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="donate.html">
+                            <span class="lang-ar">تبرع</span>
+                            <span class="lang-en">Donate</span>
+                        </a>
+                    </li>
+                    <li>
+                        <button id="lang-toggle">English</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="seal-placeholder">
+                <img src="img/jaha.png" alt="JAHA Logo" style="width: 100%; height: 100%; object-fit: contain;">
+            </div>
+
+            <h1 class="hero-title">
+                <span class="lang-ar">جمعية التراث الأردنية الأمريكية في ميشيغان</span>
+                <span class="lang-en">Jordanian American Heritage Association in Michigan</span>
+            </h1>
+
+            <p class="tagline">
+                <span class="lang-ar">"بناء جسور التواصل وتمكين المجتمع.. وحفاظ على الهوية"</span>
+                <span class="lang-en">"Building bridges, empowering community, and preserving identity"</span>
+            </p>
+
+            <div class="buttons-group">
+                <a href="donate.html" class="btn btn-primary">
+                    <span class="lang-ar">تبرع الآن</span>
+                    <span class="lang-en">Donate Now</span>
+                </a>
+                <a href="about.html" class="btn btn-secondary">
+                    <span class="lang-ar">اقرأ المزيد</span>
+                    <span class="lang-en">Read More</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="objectives container">
+        <h2 class="section-title">
+            <span class="lang-ar">ركائزنا الأساسية</span>
+            <span class="lang-en">Our Core Pillars</span>
+        </h2>
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon">🤝</div>
+                <h3>
+                    <span class="lang-ar">اجتماعية</span>
+                    <span class="lang-en">Social</span>
+                </h3>
+                <p>
+                    <span class="lang-ar">تعزيز الروابط بين أبناء الجالية ومد جسور المحبة مع المجتمع المحلي.</span>
+                    <span class="lang-en">Strengthening community ties and building bridges of love with the local
+                        society.</span>
+                </p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📈</div>
+                <h3>
+                    <span class="lang-ar">اقتصادية</span>
+                    <span class="lang-en">Economic</span>
+                </h3>
+                <p>
+                    <span class="lang-ar">دعم المبادرات الاقتصادية وبناء شبكة علاقات مهنية قوية.</span>
+                    <span class="lang-en">Supporting economic initiatives and building a strong professional
+                        network.</span>
+                </p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎓</div>
+                <h3>
+                    <span class="lang-ar">تعليمية</span>
+                    <span class="lang-en">Educational</span>
+                </h3>
+                <p>
+                    <span class="lang-ar">توفير منح دراسية وبرامج توعوية للحفاظ على اللغة والتراث.</span>
+                    <span class="lang-en">Providing scholarships and awareness programs to preserve language and
+                        heritage.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="events-highlight container">
+        <h2 class="section-title">
+            <span class="lang-ar">أبرز فعالياتنا السنوية</span>
+            <span class="lang-en">Annual Highlights</span>
+        </h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>
+                    <span class="lang-ar">الاحتفال السنوي</span>
+                    <span class="lang-en">Annual Gala</span>
+                </h3>
+                <p>
+                    <span class="lang-ar">أكبر تجمع للجالية للاحتفال بالتراث والإنجازات.</span>
+                    <span class="lang-en">The largest community gathering to celebrate heritage and achievements.</span>
+                </p>
+            </div>
+            <div class="card">
+                <h3>
+                    <span class="lang-ar">يوم التراث</span>
+                    <span class="lang-en">Heritage Day</span>
+                </h3>
+                <p>
+                    <span class="lang-ar">معرض ثقافي وفني يبرز هوية الأردن الحضارية.</span>
+                    <span class="lang-en">A cultural and artistic exhibition highlighting Jordan's civilized
+                        identity.</span>
+                </p>
+            </div>
+            <div class="card">
+                <h3>
+                    <span class="lang-ar">نزهة الصيف</span>
+                    <span class="lang-en">Summer Picnic</span>
+                </h3>
+                <p>
+                    <span class="lang-ar">لقاء عائلي مفتوح في الهواء الطلق لتعميق التواصل.</span>
+                    <span class="lang-en">An open-air family gathering to deepen connections.</span>
+                </p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="events.html" class="btn btn-secondary">
+                <span class="lang-ar">عرض كل الفعاليات</span>
+                <span class="lang-en">View All Events</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h3>JAHA Michigan</h3>
+                    <p>
+                        <span class="lang-ar">منظمة غير ربحية مسجلة.</span>
+                        <span class="lang-en">Registered Non-Profit Organization.</span>
+                    </p>
+                    <p>
+                        <span class="lang-ar">نعمل من أجل مستقبل أفضل لجاليتنا.</span>
+                        <span class="lang-en">Working for a better future for our community.</span>
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>
+                        <span class="lang-ar">روابط سريعة</span>
+                        <span class="lang-en">Quick Links</span>
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="about.html">
+                                <span class="lang-ar">مجلس الإدارة</span>
+                                <span class="lang-en">Board of Directors</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="events.html">
+                                <span class="lang-ar">البرامج</span>
+                                <span class="lang-en">Programs</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="donate.html">
+                                <span class="lang-ar">التطوع</span>
+                                <span class="lang-en">Volunteer</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>
+                        <span class="lang-ar">تواصل معنا</span>
+                        <span class="lang-en">Contact Us</span>
+                    </h3>
+                    <p>Email: info@jahamichigan.org</p>
+                    <p>Address: Michigan, USA</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">F</a>
+                        <a href="#" class="social-icon">I</a>
+                        <a href="#" class="social-icon">X</a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 JAHA Michigan. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
